@@ -79,7 +79,7 @@ export default function Quote() {
                   <label style={{ display: 'block', fontSize: '0.78rem', fontFamily: 'Montserrat, sans-serif', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.08em', marginBottom: '0.4rem', color: '#050f23' }}>Project Details *</label>
                   <textarea className="form-input" rows={5} placeholder="Describe your energy requirements, volume, timeline and any specific needs..." value={form.message} onChange={e => setForm({ ...form, message: e.target.value })} required style={{ resize: 'vertical' }} />
                 </div>
-                <button type="submit" disabled={status === 'sending'} style={{ background: '#0ea5e9', color: 'white', padding: '1.1rem 2.5rem', fontFamily: 'Montserrat, sans-serif', fontWeight: 800, fontSize: '0.9rem', letterSpacing: '0.1em', textTransform: 'uppercase', border: 'none', cursor: 'pointer', borderRadius: '8px', transition: 'background 0.2s', fontSize: '0.9rem' }}>
+                <button type="submit" disabled={status === 'sending'} style={{ background: '#0ea5e9', color: 'white', padding: '1.1rem 2.5rem', fontFamily: 'Montserrat, sans-serif', fontWeight: 800, fontSize: '0.9rem', letterSpacing: '0.1em', textTransform: 'uppercase', border: 'none', cursor: 'pointer', borderRadius: '8px', transition: 'background 0.2s' }}>
                   {status === 'sending' ? 'Submitting...' : 'Submit Quote Request'}
                 </button>
                 {status === 'error' && <p style={{ color: '#ef4444', fontSize: '0.85rem' }}>Something went wrong. Please email us directly at info@barombienergies.com</p>}
