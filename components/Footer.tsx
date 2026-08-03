@@ -18,7 +18,7 @@ export default function Footer() {
       <div style={{ padding: '5rem 5% 2rem' }}>
         <div style={{ maxWidth: '1280px', margin: '0 auto', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '3rem', marginBottom: '3rem' }}>
           <div>
-            <img src="https://barombienergies.com/wp-content/uploads/2025/11/WhatsApp_Image_2025-10-14_at_09.43.00_1ea9e931-removebg-preview-e1762973444672.png" alt="BEC" style={{ height: '60px', marginBottom: '1.25rem' }} />
+            <div style={{ fontFamily: 'Montserrat, sans-serif', fontWeight: 900, fontSize: '2rem', color: 'white', marginBottom: '1rem', letterSpacing: '-0.02em' }}>BEC<span style={{ color: '#0ea5e9', fontSize: '0.65rem', fontWeight: 600, display: 'block', letterSpacing: '0.15em', marginTop: '-6px' }}>BAROMBI ENERGIES</span></div>
             <p style={{ color: 'rgba(255,255,255,0.5)', fontSize: '0.88rem', lineHeight: 1.7, marginBottom: '1.5rem' }}>
               We are specialists in energy solutions for Africa. Our work inspires communities and drives sustainable economic growth.
             </p>

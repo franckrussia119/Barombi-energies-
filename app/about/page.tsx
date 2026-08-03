@@ -7,7 +7,7 @@ export default function About() {
   return (
     <>
       <div style={{ paddingTop: '106px', position: 'relative', minHeight: '350px', display: 'flex', alignItems: 'center', overflow: 'hidden' }}>
-        <div style={{ position: 'absolute', inset: 0, backgroundImage: 'url(https://barombienergies.com/wp-content/uploads/2025/11/6-scaled.png)', backgroundSize: 'cover', backgroundPosition: 'center' }} />
+        <div style={{ position: 'absolute', inset: 0, backgroundImage: 'url(https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&q=80)', backgroundSize: 'cover', backgroundPosition: 'center' }} />
         <div style={{ position: 'absolute', inset: 0, background: 'rgba(5,15,35,0.82)' }} />
         <div style={{ position: 'relative', zIndex: 1, padding: '4rem 5%', maxWidth: '1280px', margin: '0 auto', width: '100%' }}>
           <span style={{ fontFamily: 'Montserrat, sans-serif', fontSize: '0.72rem', fontWeight: 700, letterSpacing: '0.25em', textTransform: 'uppercase', color: '#38bdf8', display: 'block', marginBottom: '0.75rem' }}>Who We Are</span>
@@ -33,10 +33,10 @@ export default function About() {
             <Link href="/services" className="btn-primary">Explore Our Services</Link>
           </div>
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
-            <img src="https://barombienergies.com/wp-content/uploads/2025/11/3.jpg" alt="Operations" style={{ width: '100%', height: '220px', objectFit: 'cover', borderRadius: '8px' }} />
-            <img src="https://barombienergies.com/wp-content/uploads/2025/11/4.jpg" alt="Team" style={{ width: '100%', height: '220px', objectFit: 'cover', borderRadius: '8px', marginTop: '2rem' }} />
-            <img src="https://barombienergies.com/wp-content/uploads/2025/11/2.jpg" alt="Solar" style={{ width: '100%', height: '220px', objectFit: 'cover', borderRadius: '8px', marginTop: '-2rem' }} />
-            <img src="https://barombienergies.com/wp-content/uploads/2025/11/5-scaled.png" alt="Wind" style={{ width: '100%', height: '220px', objectFit: 'cover', borderRadius: '8px' }} />
+            <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800&q=80" alt="Operations" style={{ width: '100%', height: '220px', objectFit: 'cover', borderRadius: '8px' }} />
+            <img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=800&q=80" alt="Team" style={{ width: '100%', height: '220px', objectFit: 'cover', borderRadius: '8px', marginTop: '2rem' }} />
+            <img src="/images/bec-delivery.jpg" alt="Solar" style={{ width: '100%', height: '220px', objectFit: 'cover', borderRadius: '8px', marginTop: '-2rem' }} />
+            <img src="https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?w=800&q=80" alt="Wind" style={{ width: '100%', height: '220px', objectFit: 'cover', borderRadius: '8px' }} />
           </div>
         </div>
       </section>

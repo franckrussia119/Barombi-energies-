@@ -31,7 +31,7 @@ export default function Navbar() {
         <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 5%', display: 'flex', alignItems: 'center', justifyContent: 'space-between', height: '70px' }}>
           {/* Logo */}
           <Link href="/" style={{ display: 'flex', alignItems: 'center' }}>
-            <img src="https://barombienergies.com/wp-content/uploads/2025/11/WhatsApp_Image_2025-10-14_at_09.43.00_1ea9e931-removebg-preview-e1762973444672.png" alt="BEC Logo" style={{ height: '50px', width: 'auto' }} />
+            <span style={{ fontFamily: 'Montserrat, sans-serif', fontWeight: 900, fontSize: '1.6rem', color: 'white', letterSpacing: '-0.02em' }}>BEC<span style={{ color: '#0ea5e9', fontSize: '0.7rem', fontWeight: 600, display: 'block', letterSpacing: '0.1em', marginTop: '-4px' }}>BAROMBI ENERGIES</span></span>
           </Link>
 
           {/* Desktop nav */}

@@ -4,19 +4,19 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = { title: 'Projects - Barombi Energies' }
 
 const projects = [
-  { img: 'https://barombienergies.com/wp-content/uploads/2015/12/pexels-tomfisk-10396416-scaled.jpg', title: 'Solar Farm Installation', cat: 'Solar Energy', loc: 'Cameroon', desc: 'Large-scale solar farm providing clean energy to 10,000+ households.' },
-  { img: 'https://barombienergies.com/wp-content/uploads/2025/11/3.jpg', title: 'Petroleum Distribution Hub', cat: 'Petroleum', loc: 'Nigeria', desc: 'State-of-the-art fuel distribution center serving the West African market.' },
-  { img: 'https://barombienergies.com/wp-content/uploads/2025/11/2.jpg', title: 'Domestic Gas Network', cat: 'Gas Solutions', loc: 'Kenya', desc: 'City-wide domestic gas network bringing clean cooking energy to urban households.' },
-  { img: 'https://barombienergies.com/wp-content/uploads/2025/11/4.jpg', title: 'Electric Grid Extension', cat: 'Electric Power', loc: 'Ghana', desc: 'Rural electrification project connecting 50+ villages to the national grid.' },
-  { img: 'https://barombienergies.com/wp-content/uploads/2025/11/5-scaled.png', title: 'Wind Energy Farm', cat: 'Aero Power', loc: 'South Africa', desc: 'Wind farm generating 50MW of clean electricity for industrial consumers.' },
-  { img: 'https://barombienergies.com/wp-content/uploads/2025/11/6-scaled.png', title: 'Energy Audit Program', cat: 'Consulting', loc: 'Pan-African', desc: 'Energy efficiency audit program reducing costs for 200+ businesses.' },
+  { img: 'https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800&q=80', title: 'Solar Farm Installation', cat: 'Solar Energy', loc: 'Cameroon', desc: 'Large-scale solar farm providing clean energy to 10,000+ households.' },
+  { img: 'https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800&q=80', title: 'Petroleum Distribution Hub', cat: 'Petroleum', loc: 'Nigeria', desc: 'State-of-the-art fuel distribution center serving the West African market.' },
+  { img: '/images/bec-delivery.jpg', title: 'Domestic Gas Network', cat: 'Gas Solutions', loc: 'Kenya', desc: 'City-wide domestic gas network bringing clean cooking energy to urban households.' },
+  { img: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=800&q=80', title: 'Electric Grid Extension', cat: 'Electric Power', loc: 'Ghana', desc: 'Rural electrification project connecting 50+ villages to the national grid.' },
+  { img: 'https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?w=800&q=80', title: 'Wind Energy Farm', cat: 'Aero Power', loc: 'South Africa', desc: 'Wind farm generating 50MW of clean electricity for industrial consumers.' },
+  { img: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&q=80', title: 'Energy Audit Program', cat: 'Consulting', loc: 'Pan-African', desc: 'Energy efficiency audit program reducing costs for 200+ businesses.' },
 ]
 
 export default function Projects() {
   return (
     <>
       <div style={{ paddingTop: '106px', position: 'relative', minHeight: '350px', display: 'flex', alignItems: 'center', overflow: 'hidden' }}>
-        <div style={{ position: 'absolute', inset: 0, backgroundImage: 'url(https://barombienergies.com/wp-content/uploads/2025/11/1-scaled.png)', backgroundSize: 'cover', backgroundPosition: 'center' }} />
+        <div style={{ position: 'absolute', inset: 0, backgroundImage: 'url(https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=1920&q=80)', backgroundSize: 'cover', backgroundPosition: 'center' }} />
         <div style={{ position: 'absolute', inset: 0, background: 'rgba(5,15,35,0.85)' }} />
         <div style={{ position: 'relative', zIndex: 1, padding: '4rem 5%', maxWidth: '1280px', margin: '0 auto', width: '100%' }}>
           <span style={{ fontFamily: 'Montserrat, sans-serif', fontSize: '0.72rem', fontWeight: 700, letterSpacing: '0.25em', textTransform: 'uppercase', color: '#38bdf8', display: 'block', marginBottom: '0.75rem' }}>Our Portfolio</span>
